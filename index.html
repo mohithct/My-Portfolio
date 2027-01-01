@@ -1,0 +1,316 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Mohith C T | ECE Student &amp; Innovator</title>
+  <meta
+    name="description"
+    content="Portfolio of Mohith C T, first-year B.E. Electronics and Communication Engineering student at KPR Institute of Engineering and Technology (2026-2030)."
+  />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Scroll Progress Bar -->
+  <div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
+
+  <!-- 3D Animated Wireframe Mesh & Glowing Cyan Particles Canvas -->
+  <canvas id="wireframeCanvas" class="bg-canvas" aria-hidden="true"></canvas>
+
+  <!-- Desktop Mouse-Following Ambient Glow -->
+  <div class="cursor-glow" id="cursorGlow" aria-hidden="true"></div>
+
+  <!-- Mobile Top Header -->
+  <header class="mobile-header">
+    <a href="#hero" class="mobile-brand">MOHITH<span>.CT</span></a>
+    <button
+      class="nav-toggle"
+      id="navToggle"
+      type="button"
+      aria-label="Toggle navigation menu"
+      aria-expanded="false"
+      aria-controls="sidebar"
+    >
+      <span class="nav-toggle-bar"></span>
+      <span class="nav-toggle-bar"></span>
+      <span class="nav-toggle-bar"></span>
+    </button>
+  </header>
+
+  <!-- Vertical Left Navigation Sidebar -->
+  <aside class="sidebar" id="sidebar" aria-label="Primary navigation">
+    <div class="sidebar-top">
+      <a href="#hero" class="sidebar-brand">
+        <span class="brand-mark" aria-hidden="true">M</span>
+        <span class="brand-text">Mohith C T</span>
+      </a>
+      <p class="sidebar-tag">B.E. ECE &bull; 2026–2030</p>
+    </div>
+
+    <nav class="sidebar-nav">
+      <a href="#hero" class="nav-link active" data-section="hero">
+        <span class="nav-indicator" aria-hidden="true"></span>
+        <span class="nav-label">Home</span>
+      </a>
+      <a href="#about" class="nav-link" data-section="about">
+        <span class="nav-indicator" aria-hidden="true"></span>
+        <span class="nav-label">About</span>
+      </a>
+      <a href="#skills" class="nav-link" data-section="skills">
+        <span class="nav-indicator" aria-hidden="true"></span>
+        <span class="nav-label">Skills</span>
+      </a>
+      <a href="#projects" class="nav-link" data-section="projects">
+        <span class="nav-indicator" aria-hidden="true"></span>
+        <span class="nav-label">Projects</span>
+      </a>
+      <a href="#certifications" class="nav-link" data-section="certifications">
+        <span class="nav-indicator" aria-hidden="true"></span>
+        <span class="nav-label">Certifications</span>
+      </a>
+      <a href="#events" class="nav-link" data-section="events">
+        <span class="nav-indicator" aria-hidden="true"></span>
+        <span class="nav-label">Events</span>
+      </a>
+      <a href="#contact" class="nav-link" data-section="contact">
+        <span class="nav-indicator" aria-hidden="true"></span>
+        <span class="nav-label">Contact</span>
+      </a>
+    </nav>
+
+    <div class="sidebar-footer">
+      <a href="resume.pdf" download="Mohith_CT_Resume.pdf" class="sidebar-resume">
+        Resume.pdf
+      </a>
+    </div>
+  </aside>
+
+  <!-- Main Content -->
+  <div class="page-wrapper">
+    <main>
+      <!-- 1. Hero Section -->
+      <section class="hero" id="hero">
+        <!-- Moving Circular Waves & Rotating Geometric Effects -->
+        <div class="hero-geo" aria-hidden="true">
+          <div class="geo-ring geo-ring-1"></div>
+          <div class="geo-ring geo-ring-2"></div>
+          <div class="geo-ring geo-ring-3"></div>
+          <div class="geo-hex"></div>
+          <div class="circular-wave wave-a"></div>
+          <div class="circular-wave wave-b"></div>
+        </div>
+
+        <div class="container hero-grid">
+          <div class="hero-text">
+            <span class="hero-eyebrow">KPR Institute of Engineering and Technology</span>
+            <h1 class="hero-name">Mohith C T</h1>
+
+            <p class="hero-role" aria-live="polite">
+              <span class="role-prefix">&gt;_</span>
+              <span id="typingText">ECE Student</span><span class="typing-cursor" aria-hidden="true">|</span>
+            </p>
+
+            <p class="hero-subtitle">
+              First-Year B.E. Electronics and Communication Engineering (2026–2030).
+              Building foundational expertise in embedded systems, programming, and engineering simulation.
+            </p>
+
+            <div class="hero-actions">
+              <a href="#contact" class="btn btn-sm btn-primary">Contact</a>
+              <a href="#projects" class="btn btn-outline">Projects</a>
+              <a href="resume.pdf" download="Mohith_CT_Resume.pdf" class="btn btn-ghost">
+                <svg class="btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                  <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4" />
+                  <polyline points="7 10 12 15 17 10" />
+                  <line x1="12" y1="15" x2="12" y2="3" />
+                </svg>
+                Download Resume
+              </a>
+              <a href="mohith-ct-portfolio.zip" download="mohith-ct-portfolio.zip" class="btn btn-ghost">
+                <svg class="btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                  <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4" />
+                  <polyline points="7 10 12 15 17 10" />
+                  <line x1="12" y1="15" x2="12" y2="3" />
+                </svg>
+                Download Portfolio
+              </a>
+            </div>
+          </div>
+
+          <div class="hero-profile">
+            <div class="profile-orbit" aria-hidden="true"></div>
+            <div class="hero-photo-wrap">
+              <img
+                src="photo.png"
+                alt="Portrait of Mohith C T"
+                class="hero-photo"
+                width="200"
+                height="200"
+              />
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 2. About Section -->
+      <section class="section reveal" id="about">
+        <div class="container">
+          <div class="section-header">
+            <span class="section-index">01</span>
+            <h2 class="section-title">About</h2>
+          </div>
+          <div class="glass-card about-card">
+            <p class="about-text">
+              I am Mohith C T, a first-year B.E. Electronics and Communication Engineering (ECE)
+              student at KPR Institute of Engineering and Technology (2026–2030). I am developing a
+              solid foundation in programming, basic electronics, and engineering simulation tools,
+              and I enjoy applying these fundamentals in team hackathons and project expos.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <!-- 3. Skills Section -->
+      <section class="section reveal" id="skills">
+        <div class="container">
+          <div class="section-header">
+            <span class="section-index">02</span>
+            <h2 class="section-title">Skills</h2>
+          </div>
+          <ul class="skills-list" id="skillsList" aria-label="Technical and software skills">
+            <li class="skill-tag">C</li>
+            <li class="skill-tag">C++</li>
+            <li class="skill-tag">Python</li>
+            <li class="skill-tag">Basic Electronics</li>
+            <li class="skill-tag">MATLAB</li>
+            <li class="skill-tag">Canva</li>
+            <li class="skill-tag">MS Office</li>
+          </ul>
+        </div>
+      </section>
+
+      <!-- 4. Projects Section -->
+      <section class="section reveal" id="projects">
+        <div class="container">
+          <div class="section-header">
+            <span class="section-index">03</span>
+            <h2 class="section-title">Projects</h2>
+          </div>
+          <div class="projects-grid">
+            <article class="glass-card project-card" tabindex="0">
+              <div class="project-meta">Fusion 24-Hour Hackathon &bull; KPRIET</div>
+              <h3 class="project-title">LaserLink</h3>
+              <p class="project-desc">
+                Wireless audio transmission through light, developed as a team project for the Fusion
+                24-hour hackathon at KPR Institute of Engineering and Technology.
+              </p>
+              <div class="project-footer">
+                <span class="project-badge">Theme: Safety, Security &amp; Disaster Management</span>
+              </div>
+            </article>
+
+            <article class="glass-card project-card" tabindex="0">
+              <div class="project-meta">Project Expo</div>
+              <h3 class="project-title">EcoCycle</h3>
+              <p class="project-desc">
+                A sustainability-focused project centered on separating plastic waste and converting
+                it into ecobricks, showcased at a project expo.
+              </p>
+              <div class="project-footer">
+                <span class="project-badge">Plastic Waste &amp; Ecobricks</span>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- 5. Certifications Section -->
+      <section class="section reveal" id="certifications">
+        <div class="container">
+          <div class="section-header">
+            <span class="section-index">04</span>
+            <h2 class="section-title">Certifications</h2>
+          </div>
+          <ul class="cert-grid">
+            <li class="glass-card cert-item">Google Ads</li>
+            <li class="glass-card cert-item">MATLAB Onramp</li>
+            <li class="glass-card cert-item">Simulink</li>
+            <li class="glass-card cert-item">Cisco IoT Fundamentals</li>
+            <li class="glass-card cert-item">AI Fundamentals</li>
+            <li class="glass-card cert-item">Hands-Only CPR</li>
+          </ul>
+        </div>
+      </section>
+
+      <!-- 6. Events Section -->
+      <section class="section reveal" id="events">
+        <div class="container">
+          <div class="section-header">
+            <span class="section-index">05</span>
+            <h2 class="section-title">Events</h2>
+          </div>
+          <div class="events-grid">
+            <div class="glass-card event-card">
+              <h3 class="event-title">Fusion Hackathon</h3>
+              <p class="event-org">KPR Institute of Engineering and Technology (KPRIET)</p>
+            </div>
+            <div class="glass-card event-card">
+              <h3 class="event-title">Project Expo 2026</h3>
+              <p class="event-org">KPR Institute of Engineering and Technology (KPRIET)</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 7. Contact Section -->
+      <section class="section reveal" id="contact">
+        <div class="container">
+          <div class="section-header">
+            <span class="section-index">06</span>
+            <h2 class="section-title">Contact</h2>
+          </div>
+          <p class="contact-intro">
+            Open to connecting with recruiters, peers, and mentors.
+          </p>
+          <div class="contact-grid">
+            <a href="mailto:26ec178@kpriet.ac.in" class="glass-card contact-card">
+              <span class="contact-label">Email</span>
+              <span class="contact-value">26ec178@kpriet.ac.in</span>
+            </a>
+            <a href="tel:+919791795304" class="glass-card contact-card">
+              <span class="contact-label">Mobile</span>
+              <span class="contact-value">9791795304</span>
+            </a>
+            <a
+              href="https://www.linkedin.com/in/mohith-c-t-514807429"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="glass-card contact-card"
+            >
+              <span class="contact-label">LinkedIn</span>
+              <span class="contact-value">linkedin.com/in/mohith-c-t-514807429</span>
+            </a>
+            <a
+              href="https://github.com/mohith-ct"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="glass-card contact-card"
+            >
+              <span class="contact-label">GitHub</span>
+              <span class="contact-value">github.com/mohith-ct</span>
+            </a>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="container">
+        <p>&copy; 2026 Mohith C T &bull; B.E. ECE, KPR Institute of Engineering and Technology</p>
+      </div>
+    </footer>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
